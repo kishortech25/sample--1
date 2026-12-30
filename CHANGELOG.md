@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [75c4ae0] - 2026-12-30 09:55:10 IST
+
+- **Progression**: `43a4071` --> `224210e` --> `75c4ae0`
+- **Old Commit Hash**: `43a4071`
+- **New Commit Hash**: `75c4ae0`
+- **Timestamp (IST)**: `2026-12-30 09:55:10 IST`
+- **Commit Message**: `chore(env): verify toolchain and select free packages`
+
+### Progression Summary
+Completed Prompt 04 (Environment verification) in `docs/04-environment-verification.md`.
+Verified Git, installed JDK 17 via winget, and started Python 3.12 installation.
+Selected free, open-source packages avoiding any paid dependencies.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [43a4071] - 2026-12-30 09:54:40 IST
 
 - **Progression**: `6aa798c` --> `7716f2c` --> `43a4071`
