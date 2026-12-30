@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [8153696] - 2026-12-30 10:00:00 IST
+
+- **Progression**: `274a9b7` --> `124ac1f` --> `8153696`
+- **Old Commit Hash**: `274a9b7`
+- **New Commit Hash**: `8153696`
+- **Timestamp (IST)**: `2026-12-30 10:00:00 IST`
+- **Commit Message**: `feat(volunteers): add profiles, shift scheduling, overlap checks, and attendance`
+
+### Progression Summary
+Completed Prompt 09 (Management interfaces / Volunteer shifts) in `volunteers_screen.dart`.
+Added volunteer profiles with minimum necessary contact details, availability, and duties.
+Implemented shift assignment with overlap detection, capacity limits, and tap-to-confirm attendance.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [274a9b7] - 2026-12-30 09:59:00 IST
 
 - **Progression**: `bfac642` --> `7f2b51a` --> `274a9b7`
