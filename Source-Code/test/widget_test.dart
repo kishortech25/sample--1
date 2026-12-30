@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:animal_shelter_manager/app.dart';
 import 'package:animal_shelter_manager/models/entities.dart';
 import 'package:animal_shelter_manager/repositories/shelter_repository.dart';
@@ -7,6 +8,7 @@ void main() {
   late ShelterRepository repo;
 
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     repo = ShelterRepository();
     repo.isLoading = false;
     repo.seedFictionalDemoData();
