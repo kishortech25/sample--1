@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [1c97d87] - 2026-12-30 10:01:00 IST
+
+- **Progression**: `8153696` --> `d0e6add` --> `1c97d87`
+- **Old Commit Hash**: `8153696`
+- **New Commit Hash**: `1c97d87`
+- **Timestamp (IST)**: `2026-12-30 10:01:00 IST`
+- **Commit Message**: `feat(donations): track monetary and in-kind donations with restricted funds`
+
+### Progression Summary
+Completed Prompt 10 (Donations screen) in `donations_screen.dart` separating monetary and in-kind totals.
+Added validated entry dialog supporting cash, bank transfer, in-kind goods, restricted funds, and anonymous donors.
+Clearly noted that the app is an offline ledger and does not process live payments.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [8153696] - 2026-12-30 10:00:00 IST
 
 - **Progression**: `274a9b7` --> `124ac1f` --> `8153696`
