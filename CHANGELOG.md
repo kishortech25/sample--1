@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [7c53438] - 2026-12-30 10:02:00 IST
+
+- **Progression**: `1c97d87` --> `f50acbc` --> `7c53438`
+- **Old Commit Hash**: `1c97d87`
+- **New Commit Hash**: `7c53438`
+- **Timestamp (IST)**: `2026-12-30 10:02:00 IST`
+- **Commit Message**: `feat(adoptions): add public listing previews and adoption workflow`
+
+### Progression Summary
+Completed Prompt 11 (Adoptions screen) in `adoptions_screen.dart` separating public previews from staff-only workflow.
+Added manager approval toggle before publishing public adoption listings.
+Required explicit confirmation before advancing application stages or marking an animal as adopted.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [1c97d87] - 2026-12-30 10:01:00 IST
 
 - **Progression**: `8153696` --> `d0e6add` --> `1c97d87`
