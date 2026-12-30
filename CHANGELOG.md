@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [508c139] - 2026-12-30 10:03:00 IST
+
+- **Progression**: `7c53438` --> `8b1e2c6` --> `508c139`
+- **Old Commit Hash**: `7c53438`
+- **New Commit Hash**: `508c139`
+- **Timestamp (IST)**: `2026-12-30 10:03:00 IST`
+- **Commit Message**: `feat(reports): add funder report, role switcher, and privacy-safe backup`
+
+### Progression Summary
+Completed Prompt 12 (Reports, roles, and privacy) in `reports_screen.dart`.
+Added privacy-safe printable funder report summary excluding donor/medical details by default.
+Implemented local-only role switcher and JSON backup export/reset controls with confirmation.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [7c53438] - 2026-12-30 10:02:00 IST
 
 - **Progression**: `1c97d87` --> `f50acbc` --> `7c53438`
