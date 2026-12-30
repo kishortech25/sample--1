@@ -1,7 +1,10 @@
-import 'package:material_ui/material_ui.dart';
-
+import 'package:flutter/material.dart';
 import 'app.dart';
+import 'repositories/shelter_repository.dart';
 
-void main() {
-  runApp(const RainWaterApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final repo = ShelterRepository();
+  await repo.load();
+  runApp(AnimalShelterApp(repo: repo));
 }
