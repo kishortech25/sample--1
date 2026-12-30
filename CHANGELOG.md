@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [0eee0c3] - 2026-12-30 09:56:00 IST
+
+- **Progression**: `75c4ae0` --> `a05c856` --> `0eee0c3`
+- **Old Commit Hash**: `75c4ae0`
+- **New Commit Hash**: `0eee0c3`
+- **Timestamp (IST)**: `2026-12-30 09:56:00 IST`
+- **Commit Message**: `feat(arch): define shelter domain models and rename package`
+
+### Progression Summary
+Completed Prompt 05 (Project architecture) by renaming `pubspec.yaml` to `animal_shelter_manager`.
+Created `Source-Code/lib/models/entities.dart` with typed models for animals, medical logs, reminders, volunteers, shifts, donations, and adoptions.
+Added stable IDs, role permissions, JSON serialization, and copyWith helpers for offline-first state.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [75c4ae0] - 2026-12-30 09:55:10 IST
 
 - **Progression**: `43a4071` --> `224210e` --> `75c4ae0`
