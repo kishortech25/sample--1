@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [609a4d5] - 2026-12-30 10:05:00 IST
+
+- **Progression**: `10b3e39` --> `5b36c83` --> `609a4d5`
+- **Old Commit Hash**: `10b3e39`
+- **New Commit Hash**: `609a4d5`
+- **Timestamp (IST)**: `2026-12-30 10:05:00 IST`
+- **Commit Message**: `test(core): add unit and widget tests for shelter workflows`
+
+### Progression Summary
+Completed Prompt 14 (Automated tests) in `Source-Code/test/widget_test.dart`.
+Added unit tests for duplicate Shelter ID prevention, medical revision history, reminder rescheduling, shift overlap detection, donation reconciliation, and role permissions.
+Added a widget test verifying the main dashboard and navigation tabs render properly.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [10b3e39] - 2026-12-30 10:04:00 IST
 
 - **Progression**: `508c139` --> `c0150f1` --> `10b3e39`
