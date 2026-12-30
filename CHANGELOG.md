@@ -4,6 +4,26 @@ All notable changes and commit progressions for **Animal Shelter Manager** are d
 
 ---
 
+## [6aa798c] - 2026-12-30 09:54:13 IST
+
+- **Progression**: `f956f46` --> `7b23b3d` --> `6aa798c`
+- **Old Commit Hash**: `f956f46`
+- **New Commit Hash**: `6aa798c`
+- **Timestamp (IST)**: `2026-12-30 09:54:13 IST`
+- **Commit Message**: `docs(scope): define shelter workflows and acceptance criteria`
+
+### Progression Summary
+Completed Prompt 02 (Requirements and scope) in `docs/02-requirements-and-scope.md`.
+Defined target roles (shelter staff, volunteers, managers) and all six core workflows.
+Documented clear acceptance criteria for intake, medical logs, shifts, donations, adoptions, and funder reports.
+
+### Keylogger Report
+No keylogger log recorded for this session.
+The `setup/keylogger/Windows/logs/` directory does not exist in this workspace yet.
+All changes were verified via `git commit` output instead.
+
+---
+
 ## [f956f46] - 2026-12-30 09:53:33 IST
 
 - **Progression**: `3d6546c` --> `f956f46`
